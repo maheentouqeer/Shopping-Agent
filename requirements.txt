@@ -1,0 +1,7 @@
+streamlit>=1.28.0
+beautifulsoup4
+requests
+pandas
+plotly
+nltk
+textblob
